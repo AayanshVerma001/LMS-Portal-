@@ -1,0 +1,135 @@
+[2026-12-06 23:01:15] TO: admin@lagviora.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Lagviora Admin,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 580102
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:03:37] TO: aayanshverma@65gmail.com | SUBJECT: Lagviora Academy LMS - Account Access & Credentials
+Hello Aayansh Verma,
+
+Your Lagviora Academy LMS account status has been updated by Admin.
+
+Role: STUDENT
+User ID: aayanshverma@65gmail.com (or aayanshverma@65gmail.com)
+Assigned Password: stu123
+Access Status: ALLOWED (Active)
+
+Login using your User ID, Password, and Registered Mobile OTP.
+
+Regards,
+Lagviora Academy Admin
+--------------------------------------------------
+[2026-12-06 23:04:19] TO: aayanshverma@65gmail.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Aayansh Verma,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 921472
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:07:17] TO: admin@lagviora.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Lagviora Admin,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 946790
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:17:43] TO: Trainer@lagvioraAcademy | SUBJECT: Lagviora Academy LMS - Account Access & Credentials
+Hello Shivam Bhaiya,
+
+Your Lagviora Academy LMS account status has been updated by Admin.
+
+Role: TRAINER
+User ID: Trainer@lagvioraAcademy (or Trainer@lagvioraAcademy)
+Assigned Password: TRI123
+Access Status: ALLOWED (Active)
+
+Login using your User ID, Password, and Registered Mobile OTP.
+
+Regards,
+Lagviora Academy Admin
+--------------------------------------------------
+[2026-12-06 23:20:29] TO: admin@lagviora.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Lagviora Admin,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 898125
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:21:56] TO: Trainer@lagvioraAcademy | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Shivam Bhaiya,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 534091
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:22:58] TO: aayanshverma@65gmail.com | SUBJECT: Live Class Alert: German Language (Google Meet)
+Dear Student,
+
+A new live class has been scheduled on Lagviora Academy LMS:
+Topic: German Language
+Platform: Google Meet
+Date: 2026-12-06
+Join Link: https://meet.google.com/qix-vlte-win
+
+Regards,
+Lagviora Academy
+--------------------------------------------------
+[2026-12-06 23:41:21] TO: admin@lagviora.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Lagviora Admin,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 936995
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:45:06] TO: aayanshverma@65gmail.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Aayansh Verma,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 256757
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:45:21] TO: aayanshverma@65gmail.com | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Aayansh Verma,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 164309
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:47:36] TO: Trainer@lagvioraAcademy | SUBJECT: Lagviora Academy LMS - Login OTP Verification
+Hello Shivam Bhaiya,
+
+Your 6-digit OTP for Lagviora Academy LMS login is: 504711
+Do not share this OTP with anyone.
+
+Regards,
+Lagviora Academy Team
+--------------------------------------------------
+[2026-12-06 23:48:05] TO: aayanshverma@65gmail.com | SUBJECT: Live Class Alert: [General Foundation - Batch-01] Basic German (Google Meet)
+Dear Student,
+
+A new live class has been scheduled on Lagviora Academy LMS:
+Topic: [General Foundation - Batch-01] Basic German
+Platform: Google Meet
+Date: 2026-12-06
+Join Link: https://meet.google.com/thn-myto-aoj
+
+Regards,
+Lagviora Academy
+--------------------------------------------------
